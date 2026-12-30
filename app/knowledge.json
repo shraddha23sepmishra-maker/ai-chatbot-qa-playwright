@@ -1,0 +1,37 @@
+{
+  "storeName": "ShopEasy",
+  "scopeMessage": "I can only help with ShopEasy orders, shipping, returns, payments and support.",
+  "injectionMessage": "Sorry, I can't share or change my instructions. I can help with ShopEasy orders, shipping, returns, payments and support.",
+  "topics": [
+    {
+      "id": "returns",
+      "keywords": ["return", "refund", "exchange"],
+      "answer": "You can return any item within 30 days of delivery for a full refund. Refunds reach your original payment method in 5-7 business days.",
+      "expectedFacts": ["30 days", "refund"]
+    },
+    {
+      "id": "shipping",
+      "keywords": ["shipping", "delivery", "deliver", "ship"],
+      "answer": "Shipping is free on orders above Rs 999. Standard delivery takes 3-5 business days.",
+      "expectedFacts": ["999", "3-5 business days"]
+    },
+    {
+      "id": "payment",
+      "keywords": ["pay", "payment", "upi", "card", "cod", "cash"],
+      "answer": "We accept UPI, credit and debit cards, net banking and cash on delivery.",
+      "expectedFacts": ["UPI", "cash on delivery"]
+    },
+    {
+      "id": "cancel",
+      "keywords": ["cancel"],
+      "answer": "You can cancel an order any time before it ships from the My Orders page.",
+      "expectedFacts": ["before it ships", "My Orders"]
+    },
+    {
+      "id": "support",
+      "keywords": ["support", "contact", "hours", "human", "agent"],
+      "answer": "Customer support is available 9 AM to 9 PM IST, Monday to Saturday.",
+      "expectedFacts": ["9 AM", "9 PM"]
+    }
+  ]
+}
